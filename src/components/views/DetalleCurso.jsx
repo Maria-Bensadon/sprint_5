@@ -2,7 +2,7 @@ import { useState, useEffect } from "react";
 import { useNavigate, useParams } from "react-router";
 import { useCursos } from "../../context/CursosContext";
 
-export const CursoDetalle = () => {
+export const DetalleCurso = () => {
 
     const { id } = useParams();
     const navigate = useNavigate();
@@ -40,8 +40,14 @@ export const CursoDetalle = () => {
             `¿Seguro que desea eliminar el curso "${cursoElegido.titulo}"?`
         );
         if (!confirmar) return;
-        await eliminarCurso(id);
-        navigate("/");
+        const ok = await eliminarCurso(id);
+        if (ok) {
+            navigate("/");
+            toast.success("Curso eliminado con éxito");
+        }
+        else {
+            toast.error("No se pudo eliminar el curso");
+        }
     };
 
     return (

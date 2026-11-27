@@ -1,6 +1,7 @@
 import { useForm } from 'react-hook-form';
 import { useNavigate } from 'react-router';
 import { useCursos } from '../../context/CursosContext';
+import { toast } from 'react-toastify';
 
 export const AgregarCurso = () => {
 
@@ -13,8 +14,14 @@ export const AgregarCurso = () => {
     } = useForm();
 
     const onSubmit = async (data) => {
-        await agregarCurso(data);
-        navigate('/');
+        const ok = await agregarCurso(data);
+        if (ok) {
+            navigate('/');
+            toast.success("Se agrego un nuevo curso");
+        }
+        else {
+            toast.error("No se pudo agregar un nuevo curso"); 
+        }
     };
 
     return (
@@ -22,7 +29,8 @@ export const AgregarCurso = () => {
 
             <h2 className="font-bold text-2xl text-on-surface mb-6">Agregar curso</h2>
 
-            <form onSubmit={handleSubmit(onSubmit)} className="bauhaus-surface bauhaus-border bauhaus-shadow p-4 flex flex-col gap-4">
+            <form onSubmit={handleSubmit(onSubmit)}
+                className="bauhaus-surface bauhaus-border bauhaus-shadow p-4 flex flex-col gap-4 py-10">
 
                 {/* titulo */}
                 <div className="form-campo">
@@ -143,7 +151,8 @@ export const AgregarCurso = () => {
 
                 <button
                     onClick={() => navigate(`/`)}
-                    className="btn-secondary px-4 py-2 font-bold"
+                    type="button"
+                    className="btn-secondary px-4 py-2 font-bold mt-3"
                 >
                     Volver
                 </button>

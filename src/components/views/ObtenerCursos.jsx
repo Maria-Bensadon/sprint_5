@@ -1,7 +1,7 @@
 import { useCursos } from "../../context/CursosContext";
 import { ListaCursos } from "../CursoList";
 
-export const VistaCurso = () => {
+export const TodosLosCursos = () => {
 
   const { cursos, cargando, error } = useCursos();
 
