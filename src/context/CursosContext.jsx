@@ -13,6 +13,7 @@ const CursoContext = createContext(null);
 
 // 2. proveedor
 export const CursosProvider = ({ children }) => {
+    
     const [cursos, setCursos] = useState([]);
     const [cargando, setCargando] = useState(false);
     const [error, setError] = useState(null);

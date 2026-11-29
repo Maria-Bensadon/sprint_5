@@ -13,6 +13,7 @@ export const Card = ({
 }) => {
 
   const navigate = useNavigate();
+  
   const { eliminarCurso } = useCursos();
 
   const handleEliminar = async () => {

@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
 import { useNavigate, useParams } from "react-router";
 import { useCursos } from "../../context/CursosContext";
+import { toast } from 'react-toastify';
 
 export const DetalleCurso = () => {
 

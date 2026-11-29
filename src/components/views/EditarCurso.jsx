@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { useCursos } from "../../context/CursosContext";
 import { useNavigate, useParams } from "react-router";
 import { useForm } from "react-hook-form";
+import { toast } from 'react-toastify';
 
 export const EdicionCurso = () => {
   const { id } = useParams();

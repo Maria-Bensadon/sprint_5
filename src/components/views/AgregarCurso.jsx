@@ -17,7 +17,6 @@ export const AgregarCurso = () => {
         const ok = await agregarCurso(data);
         if (ok) {
             navigate('/');
-            toast.success("Se agrego un nuevo curso");
         }
         else {
             toast.error("No se pudo agregar un nuevo curso"); 
