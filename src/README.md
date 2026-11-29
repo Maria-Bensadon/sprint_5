@@ -4,7 +4,7 @@
 Una aplicacion que gestiona un centro de capacitaciones.
 
 ## Link del Demo
-**Demo:** https://s3-onmusic.netlify.app/
+**Demo:** https://sprint-5-crud.netlify.app/
 
 
 ## Qué recurso administra y qué API usás (tu backend o MockAPI, con el link / la doc).
