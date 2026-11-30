@@ -39,7 +39,7 @@ export const CursosProvider = ({ children }) => {
             const data = await getCursoById(id);
             return data;
         } catch (error) {
-            setError("No se pudo cargar el curso.");
+            throw error("No se pudo cargar el curso.");
         }
     };
 
