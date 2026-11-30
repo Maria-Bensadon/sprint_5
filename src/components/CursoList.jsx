@@ -14,7 +14,7 @@ export const ListaCursos = ({ cursos }) => {
             id={curso.id}
             titulo={curso.titulo}
             docente={curso.docente}
-            categoria={curso.categoria}
+            categoria={curso.area_tematica}
             imagen={curso.imagen}
             duracion={curso.duracionHoras}
             precio={curso.precio}

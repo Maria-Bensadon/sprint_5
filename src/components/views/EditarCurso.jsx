@@ -46,7 +46,7 @@ export const EdicionCurso = () => {
   const onSubmit = async (data) => {
     const ok = await editarCurso(id, data);
     if (ok) {
-      navigate("/");
+      navigate("/");      
       toast.success("Se edito el curso correctamente");
     }
     else {
