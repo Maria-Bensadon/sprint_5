@@ -5,7 +5,7 @@ export const Card = ({
   id,
   titulo,
   docente,
-  categoria,
+  area_tematica,
   imagen,
   duracion,
   precio,
@@ -48,7 +48,7 @@ export const Card = ({
       {/* datos */}
       <h3 className="font-bold text-base">{titulo}</h3>
       <p className="text-sm text-on-surface-variant">{docente}</p>
-      <p className="text-sm text-on-surface-variant">{categoria}</p>
+      <p className="text-sm text-on-surface-variant">{area_tematica}</p>
       <p className="text-sm text-on-surface-variant">{duracion} hs</p>
       <p className="text-lg font-bold text-on-surface">${precio}</p>
 
